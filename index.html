@@ -33,7 +33,7 @@ footer{border-top:1px solid #ffffff16;padding:22px 0;color:#8994a8;font-size:13p
 <main>
 <section class="hero wrap">
 <div><div class="eyebrow">عالم الأنمي بين يديك</div><h1>شاهد أنمياتك<br><em>بدون إنترنت</em></h1>
-<p class="lead">مع serNex، استمتع بمتابعة الأنمي والمسلسلات  للمشاهدة بدون أنترنيت . حمّل التطبيق وجرّبه بنفسك.</p>
+<p class="lead">مع serNex، استمتع بمتابعة الأنمي والمسلسلات للمشاهدة بدون أنترنيت. حمّل التطبيق وجرّبه بنفسك.</p>
 <div class="actions"><a class="btn primary" href="#" id="downloadBtn">↓ تحميل تطبيق serNex</a><a class="btn secondary" href="#about">تعرف على التطبيق</a></div>
 <div class="note">تطبيق Android بصيغة APK · حمّل التطبيق من هذا الموقع</div></div>
 <div class="visual" aria-hidden="true"><div class="glow"></div><div class="phone"><div class="screen-logo">ser<span>Nex</span></div><div class="poster">▶</div><div class="fake-lines"></div><div class="fake-lines short"></div><div class="fake-cards"><i></i><i></i><i></i></div></div></div>
@@ -41,9 +41,17 @@ footer{border-top:1px solid #ffffff16;padding:22px 0;color:#8994a8;font-size:13p
 <section class="section wrap" id="about"><h2>serNex — شاهد في أي وقت</h2><p class="sub">حمّل التطبيق وابدأ تجربتك.</p><div class="info">هل تبحث عن طريقة لمشاهدة الأنمي والمسلسلات دون اتصال بالإنترنت؟ جرّب serNex، واجعل أعمالك المفضلة قريبة منك أينما كنت.</div></section>
 </main><footer><div class="wrap">© <span id="year"></span> serNex. جميع الحقوق محفوظة.</div></footer>
 <script>
-const APK_URL = "PUT_YOUR_DIRECT_APK_LINK_HERE";
-const btn=document.getElementById("downloadBtn");
-if(APK_URL!=="PUT_YOUR_DIRECT_APK_LINK_HERE"){btn.href=APK_URL;btn.setAttribute("download","");}
-else{btn.addEventListener("click",e=>{e.preventDefault();alert("أضف رابط ملف APK المباشر داخل المتغير APK_URL في ملف index.html.");});}
-document.getElementById("year").textContent=new Date().getFullYear();
+const APK_URL = "https://www.mediafire.com/file/837p9pwtr6uvzdr/serNEX_1.2.0.apk/file";
+const btn = document.getElementById("downloadBtn");
+if (APK_URL && APK_URL !== "PUT_YOUR_DIRECT_APK_LINK_HERE") {
+  btn.href = APK_URL;
+  btn.target = "_blank";
+  btn.rel = "noopener noreferrer";
+} else {
+  btn.addEventListener("click", e => {
+    e.preventDefault();
+    alert("أضف رابط ملف APK المباشر داخل المتغير APK_URL في ملف index.html.");
+  });
+}
+document.getElementById("year").textContent = new Date().getFullYear();
 </script></body></html>
